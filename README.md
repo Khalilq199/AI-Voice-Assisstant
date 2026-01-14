@@ -2,7 +2,7 @@
 
 An AI-powered voice assistant designed to act as a **receptionist**, capable of handling user voice commands and responding with GPT-generated answers in real time.
 
-Check out the [Demo Video](https://www.youtube.com/watch?v=cD3q9o8iKaE&ab_channel=InnovationByKhalil) to see it in action!
+### Check out the [Demo Video](https://www.youtube.com/watch?v=cD3q9o8iKaE&ab_channel=InnovationByKhalil) to see it in action!
 
 
 ##  Features
